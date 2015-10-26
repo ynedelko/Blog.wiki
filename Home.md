@@ -1,5 +1,6 @@
 comments controller:
 
+```ruby
 class CommentsController < ApplicationController
   before_filter :authenticate_user!, except: [:index, :show]
   # before_filter except: [:index, :show] do
@@ -64,3 +65,4 @@ private
     params.require(:comment).permit(:text, :public_name)
   end
 end
+```
